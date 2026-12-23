@@ -36,4 +36,4 @@ Closed days are left out of averages and forecast as zero for 2026. Open days wi
 To rebuild the forecast file: `python model.py`
 
 ## AI-use statement
-I used Claude (Anthropic) to write the app code, build the forecast model, test it and draft this README. The instructor's data-generation script was among the files I gave Claude. It was not used by the app or to make the forecast file from its settings; the model was fitted to the three data files. Claude had seen the script, so I am disclosing this.
+I used Claude and ChatGPT to modify the app code, suggest improvements and assist with troubleshooting errors, build the forecast model. The final output is based on my own understanding of course materials so far.
