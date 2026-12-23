@@ -32,6 +32,8 @@ Closed days are left out of averages and forecast as zero for 2026. Open days wi
 ## Run it
     pip install -r requirements.txt
     streamlit run app.py
+    If `streamlit` is not found, use `python -m streamlit run app.py`.
+
 
 To rebuild the forecast file: `python model.py`
 
